@@ -1,0 +1,126 @@
+/* General Styles */
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Header */
+header{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Section */
+section{
+    width:90%;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+/* Headings */
+h2{
+    color:#0066cc;
+    text-align:center;
+}
+
+h3{
+    color:#333;
+}
+
+/* Paragraph */
+p{
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table, th, td{
+    border:1px solid #000;
+}
+
+th{
+    background:#0066cc;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+/* Images */
+img{
+    border-radius:8px;
+    box-shadow:0 0 8px gray;
+}
+
+/* List */
+ul{
+    font-size:17px;
+    line-height:1.8;
+}
+
+/* Form */
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0066cc;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#004a99;
+}
+
+/* Footer */
+footer{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
